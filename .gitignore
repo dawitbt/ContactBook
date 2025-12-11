@@ -1,0 +1,27 @@
+# Compiled class files
+*.class
+
+# Bin folder (compiled output)
+bin/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE-specific files
+.vscode/
+*.idea/
+*.iml
+
+# Temporary files
+*.tmp
+*.swp
+
